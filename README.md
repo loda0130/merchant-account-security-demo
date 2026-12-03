@@ -13,9 +13,10 @@
 |---|---|
 |源模板|loda0130/pm-demo-template（未修改）|
 |来源分支|main，仅默认分支|
-|TEMPLATE_VERSION|1.2.0|
-|来源提交|3b150ce369a6d6a3f300617bfd4aeb3eeffb2452|
-|提交说明|V1.2.2（与版本文件不同，保留实际值）|
+|当前 TEMPLATE_VERSION|1.3.0|
+|初始模板提交|3b150ce369a6d6a3f300617bfd4aeb3eeffb2452|
+|最新同步模板提交|553a4e0c0f79363a505a82a332eed5fae6daa624|
+|最新模板提交说明|V1.3.2（版本文件为1.3.0，保留实际值）|
 |子仓初始提交|78b8e26d3aeefac694bd8ec8ad1208bc94dc8a7e|
 |创建方式|GitHub Use this template，Public|
 |Pages|Deploy from a branch → main → /docs|
@@ -30,3 +31,6 @@ macOS可用python3。打开http://127.0.0.1:8000/。无需构建或外部CDN。�
 
 ## 开发约束
 遵循AGENTS.md和specs。业务CSS/JS留在本仓，不修改母模板。当前图与样本全部虚构，真实短信、登录凭据和生产服务不在本Demo范围。
+
+## 最新通用规范
+创建后最终复核发现母模板main更新，已读取并同步至553a4e0；补齐AGENTS、MULTI_AGENT_GUIDE、项目级Codex配置及角色文件，业务规格保留。视觉组件无差异。[调度说明](MULTI_AGENT_GUIDE.md)。

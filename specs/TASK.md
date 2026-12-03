@@ -37,3 +37,12 @@
 
 ## 测试记录格式
 场景编号｜分支/HEAD/未提交状态｜浏览器/系统｜视口/DPR/缩放｜种子及步骤｜期望/实际｜通过/失败/待验证｜截图路径。
+
+## 最终来源同步及本轮验证
+- 创建时基线3b150ce；最终读取母模板main为553a4e0c0f79363a505a82a332eed5fae6daa624，TEMPLATE_VERSION=1.3.0，提交说明V1.3.2。
+- 已逐项读取差异：AGENTS、MULTI_AGENT_GUIDE、.codex/config.toml及3个只读角色、README、TEMPLATE_VERSION、TASK、CHANGELOG。同步通用文件；项目README/TASK/CHANGELOG保持业务内容并记录来源。
+- 新增通用内容未含凭据或业务数据；不复制母模板测试结论为本项目结论。未修改母模板；最新视觉组件与初始版本相同。
+- 文档提交0cd99ad；参考图提交e014fde。后续本条同步提交由git log查看。
+- 已通过：git diff --check、HTML本地资源链接检查、LF检查、凭据特征扫描、原图SHA-256比对、node --check docs/app.js；子仓仅main、Public及模板来源元数据已核验。
+- 业务JS/状态测试、业务浏览器与三档视觉仍待T10–T15，不把准备页检查视为业务验收。
+- 本轮未启用子代理：主要为模板继承、文档准备和发布配置，由同一Agent完成。
